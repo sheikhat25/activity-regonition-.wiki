@@ -2,14 +2,16 @@
 
 This project is divided into 10 parts; they are:
 
-Human Activity Recognition
-Activity Recognition Using Smartphones Dataset
-Download the Dataset
-Load Data
-The balance of Activity Classes
-Plot Time Series Data for One Subject
-Plot Histograms Per Subject
-Plot Histograms Per Activity
-Plot Activity Duration Boxplots
-Approach to Modeling
+1. Human Activity Recognition 
+1. Activity Recognition Using Smartphones Dataset
+1. Download the Dataset
+1. Load Data
+1. The balance of Activity Classes
+1. Plot Time Series Data for One Subject
+1. Plot Histograms Per Subject
+1. Plot Histograms Per Activity
+1. Plot Activity Duration Boxplots
+1. Approach to Modeling
+
+
 
