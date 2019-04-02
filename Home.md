@@ -1,4 +1,4 @@
-How to Model Human Activity From Smartphone Data
+### How to Model Human Activity From Smartphone Data
 
 This project is divided into 10 parts; they are:
 
